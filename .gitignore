@@ -1,0 +1,26 @@
+# macOS (AppleDouble files from the external drive)
+._*
+.DS_Store
+
+# Env files: never commit real ones (docs/15 §4); examples are kept
+.env*
+!.env*.example
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Test artifacts
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# Local Claude Code settings
+.claude/settings.local.json
